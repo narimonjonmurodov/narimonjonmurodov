@@ -19,7 +19,7 @@ I design and deploy end-to-end intelligent systems—from dataset curation and T
 
 #### 1. Edge AI & Data-Centric Computer Vision
 * **[`uav-edge-vision`](https://github.com/narimonjonmurodov/uav-edge-vision)** — Onboard real-time 1080p object detection and telemetry synchronization pipeline running on NVIDIA Jetson AGX Orin with TensorRT 10, GStreamer, ArduPlane MAVLink, and TCP streaming.
-* **[`Label-for-yolo-mnm`](https://github.com/narimonjonmurodov/Label-for-yolo-mnm)** — Local web-based YOLO dataset auditing and quality-assurance tool featuring interactive bounding-box inspection, boundary warnings, automated backups, and region redaction.
+* **[`yolo-dataset-labeling-tool`](https://github.com/narimonjonmurodov/yolo-dataset-labeling-tool)** — Local web-based YOLO dataset auditing and quality-assurance tool featuring interactive bounding-box inspection, boundary warnings, automated backups, and region redaction.
 
 #### 2. Deterministic Telemetry & Propulsion Analytics
 * **[`uav-dual-esc-realtime-telemetry`](https://github.com/narimonjonmurodov/uav-dual-esc-realtime-telemetry)** — Real-time dual-ESC telemetry acquisition pipeline bridging ArduPilot Lua scripting, atomic MAVLink 2.0 `TUNNEL` packets, and event-driven UDP JSON streaming.
