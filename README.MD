@@ -50,3 +50,6 @@ I design and deploy end-to-end intelligent systems—from dataset curation and T
  • 1080p RTSP Video          • GStreamer + TensorRT 10      • TCP (SHA-256 Images)   • gcs (Map & Crop Archive)
  • Flight Controller         • MAVLink 2.0 Telemetry        • UDP (10 Hz Telemetry)  • esc-telemetry-studio
  • Dual ESC Sensors          • Real-Time Crop & Sync        • RTSP Video Stream      • siyi-zr10-gimbal-station
+ ```
+
+ ---
